@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-192729-30B4-DyadicCubeHighOddLayerDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For an even positive modulus $m$ not divisible by three, if a cube-free set contains at least $m/3$ odd residues, then its size is at most $5m/8$.",
+          "title": "A cube-free density bound with many odd residues",
+          "value": "The proposition supplies the dense odd layer case in every even modulus coprime to three, including moduli that are not powers of two."
+        },
+        "zh": {
+          "statement": "设正偶数 $m$ 不被三整除。若不含三维射影立方体的集合含有至少 $m/3$ 个奇数剩余类，则其大小至多为 $5m/8$。",
+          "title": "奇数剩余类密集时的射影立方体自由集合密度界",
+          "value": "本题对应原文陈述《奇数剩余类密集时的射影立方体自由集合密度界》，给出可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Žarko Ranđelović"
+        ],
+        "locator": "Section 1, page 2, Proposition 2",
+        "path": "README.md",
+        "prior_credit": "Žarko Ranđelović states and proves this result in the cited edition at Section 1, page 2, Proposition 2. Sisyphus-usiy supplies a complete later argument in Section 1.3, Theorem A and Section 6.",
+        "revision": "b24561a41fb42269f7ed7cb35188a1e9f361c5c1",
+        "sha256": "3b915343576d769554fe505727a314a160992d70ab6c71465e455918f318d0fd"
+      },
+      "state": "preparing",
+      "target_digest": "f002c52928b9acd4e2988328ae6e481c013b98d7f5b48992a05e06418f1bf360"
+    }
+  }
 }
