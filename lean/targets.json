@@ -24,6 +24,30 @@
           "value": "本题对应原文陈述《奇数剩余类密集时的射影立方体自由集合密度界》，给出可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty finite set obeys the hypotheses and supplies the zero-cardinality boundary.",
+        "correspondence": {
+          "conclusion": "The closed proposition states the full claimed bound or statement for all the source parameters.",
+          "correspondence": "Natural-number inequalities use cross multiplication of the source rational bounds by positive denominators.",
+          "definitions": "A projective cube consists of all nonempty sums of three generators. The generators may repeat. Parity of the least nonnegative representative is intrinsic because the modulus is even.",
+          "hypotheses": "The quantified restrictions on the input agree with the arithmetic setting in the fixed edition.",
+          "reviewer": "site-review-h0FHFNhwTVBeHXLYbGoJo2Q6WA8QHaXw8cneacz1hL4",
+          "scope": "The proposition supplies the dense odd layer case in every even modulus coprime to three, including moduli that are not powers of two.",
+          "source_statement": "The point quotation is from Section 1, page 2, Proposition 2 of the cited edition."
+        },
+        "dependencies": "The frozen statement uses the finite set, number theoretic and ordered field definitions from Mathlib.",
+        "domains": "The Lean declaration binds the same finite sets and their natural-number sizes as the source.",
+        "evidence": {
+          "audit_sha256": "c0b473a5a0befe4ad6f65701d2176ad5c7ec7568978936cac7158e47db8bfa85",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9d305a5ef673eee54a07db9fa0edef252118533c4cdeb267ebc37966343c2b18"
+        },
+        "nonvacuity": "The empty set avoids all cubes. In a nontrivial group, a set with a single element of order at least four also avoids the full projective cube.",
+        "preparer": "site-publication-b24561a41fb42269f7ed7cb35188a1e9f361c5c1",
+        "reviewer": "site-review-h0FHFNhwTVBeHXLYbGoJo2Q6WA8QHaXw8cneacz1hL4",
+        "source_sha256": "3b915343576d769554fe505727a314a160992d70ab6c71465e455918f318d0fd",
+        "target_digest": "f002c52928b9acd4e2988328ae6e481c013b98d7f5b48992a05e06418f1bf360"
+      },
       "source": {
         "authors": [
           "Žarko Ranđelović"
@@ -34,7 +58,7 @@
         "revision": "b24561a41fb42269f7ed7cb35188a1e9f361c5c1",
         "sha256": "3b915343576d769554fe505727a314a160992d70ab6c71465e455918f318d0fd"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f002c52928b9acd4e2988328ae6e481c013b98d7f5b48992a05e06418f1bf360"
     }
   }

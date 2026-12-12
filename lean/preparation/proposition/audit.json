@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Evenness and positivity imply a nonempty odd layer. A group of order two is covered and the odd singleton meets the density threshold.",
+      "clause": "source-claim",
+      "conclusion": "The prescribed threshold gives cardinality at most five eighths of the full order, with denominators cleared by positive integers.",
+      "definitions": "Oddness is tested on the canonical natural representative and is independent of that choice because the group order is even.",
+      "dependencies": "Finite cyclic groups, the odd-residue filter, integer cardinalities and additive cube membership suffice for the formal target.",
+      "hypotheses": "The cube-free condition and threshold of at least one third of the full order are imposed separately, as in Proposition 2.",
+      "nonvacuity": "In order eight the union of the odd residues and the residue four has cardinality five and meets the threshold.",
+      "quantifiers": "Every positive even modulus coprime to three and every finite subset of the full cyclic group are quantified.",
+      "scope_and_credit": "This is Proposition 2 of the fixed edition, which also covers even moduli outside powers of two.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9d305a5ef673eee54a07db9fa0edef252118533c4cdeb267ebc37966343c2b18",
+  "repository": "lean4human/L4H-20261212-192729-30B4-DyadicCubeHighOddLayerDensity",
+  "reviewer_operation": "site-review-h0FHFNhwTVBeHXLYbGoJo2Q6WA8QHaXw8cneacz1hL4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every positive even modulus coprime to three and every finite subset of the full cyclic group are quantified. Oddness is tested on the canonical natural representative and is independent of that choice because the group order is even. The cube-free condition and threshold of at least one third of the full order are imposed separately, as in Proposition 2. The prescribed threshold gives cardinality at most five eighths of the full order, with denominators cleared by positive integers. Evenness and positivity imply a nonempty odd layer. A group of order two is covered and the odd singleton meets the density threshold. In order eight the union of the odd residues and the residue four has cardinality five and meets the threshold. Finite cyclic groups, the odd-residue filter, integer cardinalities and additive cube membership suffice for the formal target. This is Proposition 2 of the fixed edition, which also covers even moduli outside powers of two.",
+  "source_digest": "3b915343576d769554fe505727a314a160992d70ab6c71465e455918f318d0fd",
+  "target_id": "proposition"
+}
