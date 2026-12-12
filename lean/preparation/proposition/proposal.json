@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "|A|\\leq 5m/8",
+      "id": "source-claim",
+      "lean_fragment": "∀ (m : ℕ) [NeZero m], Even m → ¬ 3 ∣ m →\n    ∀ A : Finset (ZMod m), ProjectiveCubeFree A →\n      m ≤ 3 * (A.filter fun x => x.val % 2 = 1).card →\n      8 * A.card ≤ 5 * m",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-b24561a41fb42269f7ed7cb35188a1e9f361c5c1",
+  "reading": {
+    "en": {
+      "contribution": "The proposition supplies the dense odd layer case in every even modulus coprime to three, including moduli that are not powers of two.",
+      "credit": "Žarko Ranđelović, Sets without projective cubes in cyclic groups, November 2026 arXiv edition, Section 1, page 2, Proposition 2.",
+      "motivation": "The proposition supplies the dense odd layer case in every even modulus coprime to three, including moduli that are not powers of two.",
+      "statement": "For an even positive modulus $m$ not divisible by three, if a cube-free set contains at least $m/3$ odd residues, then its size is at most $5m/8$.",
+      "title": "A cube-free density bound with many odd residues"
+    },
+    "zh": {
+      "contribution": "将该出处的完整命题写成闭合的 Lean 命题。",
+      "credit": "Žarko Ranđelović，《循环群中不含射影立方体的集合》，二零二六年十一月预印本第一版。Section 1, page 2, Proposition 2。",
+      "motivation": "对《奇数剩余类密集时的射影立方体自由集合密度界》作独立核验。",
+      "statement": "设正偶数 $m$ 不被三整除。若不含三维射影立方体的集合含有至少 $m/3$ 个奇数剩余类，则其大小至多为 $5m/8$。",
+      "title": "奇数剩余类密集时的射影立方体自由集合密度界"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-192729-30B4-DyadicCubeHighOddLayerDensity",
+  "review_scope": {
+    "boundary_cases": "The empty finite set obeys the hypotheses and supplies the zero-cardinality boundary.",
+    "correspondence": {
+      "conclusion": "The closed proposition states the full claimed bound or statement for all the source parameters.",
+      "correspondence": "Natural-number inequalities use cross multiplication of the source rational bounds by positive denominators.",
+      "definitions": "A projective cube consists of all nonempty sums of three generators. The generators may repeat. Parity of the least nonnegative representative is intrinsic because the modulus is even.",
+      "hypotheses": "The quantified restrictions on the input agree with the arithmetic setting in the fixed edition.",
+      "reviewer": "site-review-h0FHFNhwTVBeHXLYbGoJo2Q6WA8QHaXw8cneacz1hL4",
+      "scope": "The proposition supplies the dense odd layer case in every even modulus coprime to three, including moduli that are not powers of two.",
+      "source_statement": "The point quotation is from Section 1, page 2, Proposition 2 of the cited edition."
+    },
+    "dependencies": "The frozen statement uses the finite set, number theoretic and ordered field definitions from Mathlib.",
+    "domains": "The Lean declaration binds the same finite sets and their natural-number sizes as the source.",
+    "nonvacuity": "The empty set avoids all cubes. In a nontrivial group, a set with a single element of order at least four also avoids the full projective cube.",
+    "preparer": "site-publication-b24561a41fb42269f7ed7cb35188a1e9f361c5c1",
+    "reviewer": "site-review-h0FHFNhwTVBeHXLYbGoJo2Q6WA8QHaXw8cneacz1hL4",
+    "source_sha256": "3b915343576d769554fe505727a314a160992d70ab6c71465e455918f318d0fd",
+    "target_digest": "f002c52928b9acd4e2988328ae6e481c013b98d7f5b48992a05e06418f1bf360"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Žarko Ranđelović"
+    ],
+    "locator": "Section 1, page 2, Proposition 2",
+    "path": "README.md",
+    "prior_credit": "Žarko Ranđelović states and proves this result in the cited edition at Section 1, page 2, Proposition 2. Sisyphus-usiy supplies a complete later argument in Section 1.3, Theorem A and Section 6.",
+    "revision": "b24561a41fb42269f7ed7cb35188a1e9f361c5c1",
+    "sha256": "3b915343576d769554fe505727a314a160992d70ab6c71465e455918f318d0fd"
+  },
+  "source_digest": "3b915343576d769554fe505727a314a160992d70ab6c71465e455918f318d0fd",
+  "sources": {
+    "README.md": {
+      "sha256": "3b915343576d769554fe505727a314a160992d70ab6c71465e455918f318d0fd"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef ProjectiveCubeFree {G : Type} [AddCommMonoid G] (A : Finset G) : Prop :=\n  ¬ ∃ x y z : G, x ∈ A ∧ y ∈ A ∧ z ∈ A ∧ x + y ∈ A ∧ x + z ∈ A ∧\n    y + z ∈ A ∧ x + y + z ∈ A\n\ndef wishpool_target_prop : Prop :=\n  ∀ (m : ℕ) [NeZero m], Even m → ¬ 3 ∣ m →\n    ∀ A : Finset (ZMod m), ProjectiveCubeFree A →\n      m ≤ 3 * (A.filter fun x => x.val % 2 = 1).card →\n      8 * A.card ≤ 5 * m\n",
+    "state": "preparing",
+    "target_digest": "f002c52928b9acd4e2988328ae6e481c013b98d7f5b48992a05e06418f1bf360"
+  },
+  "target_id": "proposition"
+}
